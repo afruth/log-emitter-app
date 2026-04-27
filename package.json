@@ -1,0 +1,9 @@
+{
+  "name": "log-emitter-app",
+  "version": "1.0.0",
+  "description": "Tiny service that emits realistic-looking log lines on a fixed interval, for the cloud-CLIs / log-reading workshop exercise.",
+  "main": "src/emitter.js",
+  "scripts": {
+    "start": "node src/emitter.js"
+  }
+}
